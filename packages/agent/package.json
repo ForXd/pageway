@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@zllling/pageway-protocol": "workspace:*",
-    "ajv": "8.20.0"
+    "ajv": "8.21.0"
   },
   "publishConfig": {
     "access": "public",

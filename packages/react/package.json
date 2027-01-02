@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@zllling/pageway-protocol": "workspace:*",
-    "ajv": "^8.17.1",
+    "ajv": "^8.21.0",
     "@zllling/pageway-agent": "workspace:*"
   },
   "peerDependencies": {
